@@ -1,0 +1,6 @@
+{
+  "name": "Romantic Birthday Surprise Canvas",
+  "description": "An interactive, romantic birthday application featuring a virtual flower bouquet maker, love letter reveal, music player, memory gallery, star map, and surprise cake cutting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
